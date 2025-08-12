@@ -1,0 +1,21 @@
+package com.aktie.feira.domain.repositories;
+
+import java.util.List;
+
+import com.aktie.feira.domain.entities.StockMovementBO;
+import com.aktie.feira.domain.vo.QueryFieldInfoVO;
+
+/**
+ * @author WSpagnol
+ */
+public interface IStockMovementRepository {
+
+    StockMovementBO create(StockMovementBO bo);
+
+    List<StockMovementBO> findAllBy(List<QueryFieldInfoVO> id);
+    
+    StockMovementBO findFirstBy(List<QueryFieldInfoVO> id);
+
+    List<StockMovementBO> findLastMovBy(List<QueryFieldInfoVO> id);
+    
+}
