@@ -7,11 +7,11 @@ import com.aktie.feira.utils.EnumUtil;
  */
 public enum EnumMeasurementUnit implements IEnum {
 
-    KG("KG", "Kilograma"),
-    G("G", "Grama"),
-    L("L", "Litro"),
-    ML("ML", "Mililitro"),
-    QTD("QTD", "Quantidade");
+    KILOGRAMA("KG", "Kilograma"),
+    GRAMA("G", "Grama"),
+    LITRO("L", "Litro"),
+    MILILITRO("ML", "Mililitro"),
+    QUANTIDADE("QTD", "Quantidade");
 
     private final String key;
     private final String label;

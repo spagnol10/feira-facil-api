@@ -7,9 +7,9 @@ import com.aktie.feira.utils.EnumUtil;
  */
 public enum EnumMeasurementType implements IEnum {
 
-    UNIT("UNIT", "Unidade"),
-    BOX("BOX", "Caixa"),
-    WEIGHT("WEIGHT", "Peso"),
+    UNIDADE("UNIT", "Unidade"),
+    CAIXA("BOX", "Caixa"),
+    PESO("WEIGHT", "Peso"),
     VOLUME("VOLUME", "Volume");
 
     private final String key;

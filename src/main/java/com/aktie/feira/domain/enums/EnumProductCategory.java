@@ -8,7 +8,7 @@ import com.aktie.feira.utils.EnumUtil;
 public enum EnumProductCategory implements IEnum {
 
     FRUITS("FRUITS", "Frutas"),
-    VEGETABLES("VEGETABLES", "Hortaliças"),
+    VERDURA("VEGETABLES", "Hortaliças"),
     LEGUMES("LEGUMES", "Legumes"),
     HERBS_SPICES("HERBS_SPICES", "Ervas e Temperos"),
     HOMEMADE_PRODUCTION("HOMEMADE_PRODUCTION", "Produção Caseira"),
