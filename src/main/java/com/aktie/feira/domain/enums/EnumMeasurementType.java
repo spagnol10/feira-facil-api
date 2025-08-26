@@ -6,21 +6,27 @@ import com.aktie.feira.utils.EnumUtil;
  * @author WSpagnol
  */
 public enum EnumMeasurementType implements IEnum {
-    
-    UNIT("UNIT"),
-    BOX("BOX"),
-    WEIGHT("WEIGHT"),
-    VOLUME("VOLUME");
+
+    UNIT("UNIT", "Unidade"),
+    BOX("BOX", "Caixa"),
+    WEIGHT("WEIGHT", "Peso"),
+    VOLUME("VOLUME", "Volume");
 
     private final String key;
+    private final String label;
 
-    private EnumMeasurementType(String key) {
+    private EnumMeasurementType(String key, String label) {
         this.key = key;
+        this.label = label;
     }
 
     @Override
     public String getKey() {
         return key;
+    }
+
+    public String getLabel() {
+        return label;
     }
 
     @Override
@@ -31,5 +37,4 @@ public enum EnumMeasurementType implements IEnum {
     public static EnumMeasurementType parseByKey(String key) {
         return (EnumMeasurementType) EnumUtil.parseByKey(EnumMeasurementType.class, key);
     }
-
 }

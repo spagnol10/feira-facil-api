@@ -6,26 +6,22 @@ import com.aktie.feira.utils.EnumUtil;
  * @author WSpagnol
  */
 public enum EnumProductCategory implements IEnum {
-    
+
     FRUITS("FRUITS", "Frutas"),
     VEGETABLES("VEGETABLES", "Hortaliças"),
     LEGUMES("LEGUMES", "Legumes"),
-    ANIMAL_ORIGIN("ANIMAL_ORIGIN", "Origem Animal"),
     HERBS_SPICES("HERBS_SPICES", "Ervas e Temperos"),
     HOMEMADE_PRODUCTION("HOMEMADE_PRODUCTION", "Produção Caseira"),
     CEREALS_GRAINS("CEREALS_GRAINS", "Grãos e Cereais"),
-    SNACKS("SNACKS", "Lanches"),
     CRAFTS("CRAFTS", "Artesanato"),
-    FLOWERS("FLOWERS", "Flores"),
-    HOUSEHOLD_UTENSILS("HOUSEHOLD_UTENSILS", "Utensílios Domésticos");
+    FLOWERS("FLOWERS", "Flores");
 
     private final String key;
+    private final String label;
 
-    private final String description;
-
-    private EnumProductCategory(String key, String description) {
+    EnumProductCategory(String key, String label) {
         this.key = key;
-        this.description = description;
+        this.label = label;
     }
 
     @Override
@@ -33,8 +29,8 @@ public enum EnumProductCategory implements IEnum {
         return key;
     }
 
-    public String getDescription() {
-        return description;
+    public String getLabel() {
+        return label;
     }
 
     @Override

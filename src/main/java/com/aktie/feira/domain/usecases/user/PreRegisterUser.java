@@ -10,10 +10,7 @@ import com.aktie.feira.domain.repositories.IUserRepository;
 import com.aktie.feira.domain.utils.EnumUtil;
 import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;
-import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
-
-import java.util.List;
 
 /**
  * @author WSpagnol

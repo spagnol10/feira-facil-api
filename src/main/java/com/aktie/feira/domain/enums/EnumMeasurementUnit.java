@@ -6,22 +6,28 @@ import com.aktie.feira.utils.EnumUtil;
  * @author WSpagnol
  */
 public enum EnumMeasurementUnit implements IEnum {
-    
-    KG("Kilograma"),
-    G("Grama"),
-    L("Litro"),
-    ML("Mililitro"),
-    QTD("Quantidade");
+
+    KG("KG", "Kilograma"),
+    G("G", "Grama"),
+    L("L", "Litro"),
+    ML("ML", "Mililitro"),
+    QTD("QTD", "Quantidade");
 
     private final String key;
+    private final String label;
 
-    private EnumMeasurementUnit(String key) {
+    private EnumMeasurementUnit(String key, String label) {
         this.key = key;
+        this.label = label;
     }
 
     @Override
     public String getKey() {
         return key;
+    }
+
+    public String getLabel() {
+        return label;
     }
 
     @Override
@@ -32,5 +38,4 @@ public enum EnumMeasurementUnit implements IEnum {
     public static EnumMeasurementUnit parseByKey(String key) {
         return (EnumMeasurementUnit) EnumUtil.parseByKey(EnumMeasurementUnit.class, key);
     }
-
 }

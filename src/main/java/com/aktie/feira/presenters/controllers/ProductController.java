@@ -64,6 +64,7 @@ public class ProductController {
     @Path("/{productId}")
     public ProductResDTO update(@HeaderParam("companyId") String companyId, @PathParam("productId") String productId,
             ProductDTO productDTO) {
+
         return service.updateProduct(companyId, productId, productDTO);
 
     }

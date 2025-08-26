@@ -1,10 +1,5 @@
 package com.aktie.feira.domain.usecases.company;
 
-import java.util.List;
-import java.util.Objects;
-import java.util.UUID;
-import java.util.stream.Collectors;
-
 import com.aktie.feira.domain.dtos.CompanyDTO;
 import com.aktie.feira.domain.dtos.FairDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
@@ -17,6 +12,11 @@ import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
+
+import java.util.List;
+import java.util.Objects;
+import java.util.UUID;
+import java.util.stream.Collectors;
 
 /**
  * @author WSpagnol
@@ -74,13 +74,13 @@ public class CreateCompany {
             throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Feiras");
         }
 
-        if (Objects.isNull(dto.getPlan())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Plano");
-        }
-
-        if (Objects.isNull(dto.getPlan().getType())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Tipo do plano");
-        }
+//        if (Objects.isNull(dto.getPlan())) {
+//            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Plano");
+//        }
+//
+//        if (Objects.isNull(dto.getPlan().getType())) {
+//            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Tipo do plano");
+//        }
 
         if (dto.isOrganization()) {
             validateCompany(dto);
