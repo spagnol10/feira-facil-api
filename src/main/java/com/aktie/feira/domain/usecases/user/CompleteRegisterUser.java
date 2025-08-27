@@ -76,7 +76,8 @@ public class CompleteRegisterUser {
                 throw new AktieException(EnumErrorCode.DUPLICIDADE_REGISTRO, "E-mail");
             }
 
-            return;
+        } catch (AktieException e) {
+            throw e;
         } catch (Exception ex) {
             throw new AktieException(EnumErrorCode.CAMPO_INVALIDO, "E-mail");
         }
