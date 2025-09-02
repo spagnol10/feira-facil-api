@@ -12,7 +12,7 @@ import com.aktie.feira.infra.utils.exception.AktieException;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class FindCnpjData {
 

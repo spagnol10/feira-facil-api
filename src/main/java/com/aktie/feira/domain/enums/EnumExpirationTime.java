@@ -5,7 +5,7 @@ import com.aktie.feira.utils.EnumUtil;
 import java.time.LocalDateTime;
 
 /**
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public enum EnumExpirationTime implements IEnum {
 

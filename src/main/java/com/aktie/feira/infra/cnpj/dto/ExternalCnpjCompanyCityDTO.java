@@ -4,7 +4,7 @@ import jakarta.json.bind.annotation.JsonbProperty;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class ExternalCnpjCompanyCityDTO {
 

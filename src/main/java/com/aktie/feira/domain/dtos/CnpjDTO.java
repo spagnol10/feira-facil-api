@@ -2,7 +2,7 @@ package com.aktie.feira.domain.dtos;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class CnpjDTO {
     

@@ -12,7 +12,7 @@ import jakarta.ws.rs.core.MediaType;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 @RegisterRestClient(configKey = "cnpj-api")
 public interface RestClientCnpj {

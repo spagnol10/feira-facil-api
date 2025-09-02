@@ -36,14 +36,14 @@ public class CompanyService extends AbstractService {
         var addCompanyPlan = new AddCompanyPlan(pgCompanyRepo, pgCompanyPlanRepository);
 
         //TODO - FRONT DEVE ENVIAR O CODIGO DO PLANO SELECIONADO
-//        dto.setPlan(null);
+        dto.setPlan(null);
 
         var createdCompany = create.execute(dto);
 
         addUserToCompany.execute(createdCompany, strUserId);
 
         //TODO - PARA DAI AQUI ADICIONAR O PLANO SELECIONADO HA EMPRESA
-        addCompanyPlan.execute(createdCompany.getId(), EnumPlanType.TRIAL);
+        addCompanyPlan.execute(createdCompany.getId(), EnumPlanType.WITH_POS_SUBSCRIPTION);
 
         return new CreateCompanyResDTO(
                 createdCompany.getId(),

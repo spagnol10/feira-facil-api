@@ -4,7 +4,7 @@ import com.aktie.feira.domain.dtos.CnpjDTO;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public interface ICnpjClient {
 

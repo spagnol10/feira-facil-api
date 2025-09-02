@@ -13,7 +13,7 @@ import jakarta.inject.Inject;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 @ApplicationScoped
 public class CnpjRepository implements ICnpjClient {
