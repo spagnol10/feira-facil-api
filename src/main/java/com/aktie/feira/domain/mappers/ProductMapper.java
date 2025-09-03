@@ -1,6 +1,7 @@
 package com.aktie.feira.domain.mappers;
 
 import java.math.BigDecimal;
+import java.util.Base64;
 import java.util.Objects;
 
 import com.aktie.feira.domain.dtos.ProductDTO;

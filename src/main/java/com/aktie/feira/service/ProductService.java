@@ -34,7 +34,9 @@ public class ProductService extends AbstractService {
 
         var company = findCompany(companyId);
 
-        return new CreateProduct(pgProductRepo).execute(company, productDTO);
+        var createProduct = new CreateProduct(pgProductRepo, cloudinaryCdnRepo);
+
+        return createProduct.execute(company, productDTO, defaultProductImageUrl);
 
     }
 

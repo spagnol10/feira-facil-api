@@ -31,17 +31,17 @@ public class AuthService extends AbstractService {
     public TokenDTO genToken(LoginDTO dto) {
 
         if (dto == null) {
-            throw new AktieException(EnumErrorCode.OBJETO_OBRIGATORIO, "dados login");
+            throw new AktieException(EnumErrorCode.OBJETO_OBRIGATORIO, "Dados login");
         }
 
         var formattedPhone = StringUtil.onlyNumbers(dto.phone());
 
         if (StringUtil.isNullOrEmpty(formattedPhone)) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "telefone");
+            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Telefone");
         }
 
         if (StringUtil.isNullOrEmpty(dto.password())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "password");
+            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Password");
         }
 
         var findUserBy = new FindUserBy(pgUserRepo);

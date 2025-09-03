@@ -1,5 +1,6 @@
 package com.aktie.feira.service;
 
+import com.aktie.feira.infra.cloudinary.repositories.CloudinaryCdnRepository;
 import com.aktie.feira.infra.database.postgres.repositories.*;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
@@ -87,6 +88,12 @@ public abstract class AbstractService {
 
     @Inject
     PgCompanySplitRepository companySplitRepository;
+
+    @Inject
+    CloudinaryCdnRepository cloudinaryCdnRepo;
+
+    @ConfigProperty(name = "default.product.image.url")
+    protected String defaultProductImageUrl;
 
     @ConfigProperty(name = "local.key")
     protected String localKey;

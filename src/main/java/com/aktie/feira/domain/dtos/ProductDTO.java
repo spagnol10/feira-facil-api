@@ -151,5 +151,4 @@ public class ProductDTO {
         this.active = active;
     }
     
-    
 }
