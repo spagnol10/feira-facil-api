@@ -1,7 +1,7 @@
 package com.aktie.feira.domain.usecases.user;
 
-import com.aktie.feira.domain.dtos.CompleteRegisterUserDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.CompleteRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.AddressMapper;
 import com.aktie.feira.domain.mappers.UserMapper;

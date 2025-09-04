@@ -1,7 +1,7 @@
 package com.aktie.feira.domain.repositories.external;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 
 public interface IAcquirerTrxClient {
 

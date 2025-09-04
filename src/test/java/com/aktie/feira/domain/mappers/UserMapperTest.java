@@ -1,8 +1,8 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.PreRegisterUserDTO;
-import com.aktie.feira.domain.dtos.SimplifiedUserDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.PreRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.SimplifiedUserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.entities.UserBO;
 import com.aktie.feira.domain.enums.EnumGender;
 import com.aktie.feira.domain.enums.EnumRole;

@@ -2,7 +2,7 @@ package com.aktie.feira.infra.cnpj;
 
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 
-import com.aktie.feira.domain.dtos.CnpjDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.external.ICnpjClient;
 import com.aktie.feira.infra.cnpj.mapper.CpnjExternalMapper;

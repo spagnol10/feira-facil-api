@@ -1,6 +1,6 @@
 package com.aktie.feira.presenters.controllers;
 
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.service.SplitOrderRuleService;
 
 import jakarta.annotation.security.RolesAllowed;

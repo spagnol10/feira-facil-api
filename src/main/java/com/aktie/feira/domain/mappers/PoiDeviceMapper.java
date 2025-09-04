@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.PoiDeviceDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiDeviceDTO;
 import com.aktie.feira.domain.entities.PoiDeviceBO;
 
 /**

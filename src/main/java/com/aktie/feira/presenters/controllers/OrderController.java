@@ -1,7 +1,7 @@
 package com.aktie.feira.presenters.controllers;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
-import com.aktie.feira.domain.dtos.PageResultDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.presenters.dtos.OrderResDTO;
 import com.aktie.feira.service.OrderService;
 

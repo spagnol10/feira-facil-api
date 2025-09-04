@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.company;
 
-import com.aktie.feira.domain.dtos.AntecipationConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.AntecipationConfigDTO;
 import com.aktie.feira.domain.entities.AnticipationConfigBO;
 import com.aktie.feira.domain.mappers.AnticipationConfigMapper;
 import com.aktie.feira.domain.repositories.IAnticipationConfig;

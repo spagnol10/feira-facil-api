@@ -2,7 +2,7 @@ package com.aktie.feira.domain.usecases.product;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.ProductMapper;
 import com.aktie.feira.domain.repositories.IProductRepository;

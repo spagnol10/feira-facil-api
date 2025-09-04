@@ -5,9 +5,9 @@ import java.util.Objects;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
-import com.aktie.feira.domain.dtos.FilterProductDTO;
-import com.aktie.feira.domain.dtos.PageResultDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumProductCategory;

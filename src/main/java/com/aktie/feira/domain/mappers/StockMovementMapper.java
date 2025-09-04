@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.StockMovementDTO;
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.entities.StockMovementBO;
 
 /**
@@ -18,7 +18,6 @@ public class StockMovementMapper {
 
         dto.setId(bo.getId());
         dto.setType(bo.getType());
-        dto.setCategory(bo.getCategory());
         dto.setProductId(bo.getProduct().getId().getValue().toString());
         dto.setProduct(ProductMapper.toDTO(bo.getProduct()));
         dto.setBalance(bo.getBalance());
@@ -33,7 +32,6 @@ public class StockMovementMapper {
         return new StockMovementBO.Builder()
                 .withId(dto.getId())
                 .withType(dto.getType())
-                .withCategory(dto.getCategory())
                 .withProduct(ProductMapper.toBO(dto.getProduct()))
                 .withBalance(dto.getBalance())
                 .withCreatedAt(dto.getCreatedAt())

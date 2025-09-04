@@ -15,8 +15,8 @@ import static org.mockito.Mockito.when;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
 
-import com.aktie.feira.domain.dtos.SimplifiedUserDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.SimplifiedUserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.entities.UserBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumGender;

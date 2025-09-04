@@ -5,7 +5,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumGender;
 import com.aktie.feira.domain.enums.EnumRole;

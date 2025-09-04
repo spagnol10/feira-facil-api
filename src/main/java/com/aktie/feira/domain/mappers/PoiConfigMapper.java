@@ -2,7 +2,7 @@ package com.aktie.feira.domain.mappers;
 
 import java.util.stream.Collectors;
 
-import com.aktie.feira.domain.dtos.PoiConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiConfigDTO;
 import com.aktie.feira.domain.entities.PoiConfigBO;
 
 /**

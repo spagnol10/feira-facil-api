@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.entities.SplitOrderBO;
 
 import java.util.stream.Collectors;

@@ -2,9 +2,9 @@ package com.aktie.feira.domain.usecases.company;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.AddressDTO;
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.FairDTO;
+import com.aktie.feira.domain.dtos.user.AddressDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
 import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.CompanyMapper;

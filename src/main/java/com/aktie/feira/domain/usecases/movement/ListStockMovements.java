@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.movement;
 
-import com.aktie.feira.domain.dtos.StockMovementDTO;
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.entities.StockMovementBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.StockMovementMapper;

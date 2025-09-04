@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 import java.util.List;
 import java.util.Objects;
 
-import com.aktie.feira.domain.dtos.StockMovementDTO;
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.entities.StockBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumMovementType;
@@ -56,7 +56,7 @@ public class CreateStockMovement {
 
         var lastMoviment = stockMovRepo.findFirstBy(query);
 
-        if (EnumMovementType.DOWN.equals(movement.getType())) {
+        if (EnumMovementType.OUT.equals(movement.getType())) {
 
             if (Objects.isNull(lastMoviment)) {
                 throw new AktieException(EnumErrorCode.PRODUTO_SEM_MOVIMENTO);
@@ -118,10 +118,6 @@ public class CreateStockMovement {
     }
     
     private void validateFields(StockMovementDTO dto) {
-        
-        if (Objects.isNull(dto.getCategory())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "categoria");
-        }
         
         if (Objects.isNull(dto.getType())) {
             throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "tipo");

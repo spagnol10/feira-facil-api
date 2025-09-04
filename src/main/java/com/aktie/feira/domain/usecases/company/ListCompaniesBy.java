@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.company;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
 import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.CompanyMapper;

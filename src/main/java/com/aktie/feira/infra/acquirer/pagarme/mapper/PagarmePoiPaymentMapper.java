@@ -2,7 +2,7 @@ package com.aktie.feira.infra.acquirer.pagarme.mapper;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.OrderPaymentDTO;
+import com.aktie.feira.domain.dtos.order.OrderPaymentDTO;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmePoiPaymentDTO;
 
 public class PagarmePoiPaymentMapper {

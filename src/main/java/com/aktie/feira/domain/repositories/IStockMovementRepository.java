@@ -12,7 +12,7 @@ public interface IStockMovementRepository {
 
     StockMovementBO create(StockMovementBO bo);
 
-    List<StockMovementBO> findAllBy(List<QueryFieldInfoVO> id);
+    List<StockMovementBO> findAllBy(QueryFieldInfoVO id);
     
     StockMovementBO findFirstBy(List<QueryFieldInfoVO> id);
 

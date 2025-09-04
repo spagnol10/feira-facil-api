@@ -23,10 +23,12 @@ public class FindStockMovements {
 
     public List<PgStockMovement> execute(String companyId, String productId, int page) {
 
-        var query = List.of(
-            new QueryFieldInfoVO("stock.company.id", Utils.getUUIDfromStr(companyId)),
-            new QueryFieldInfoVO("product.id", Utils.getUUIDfromStr(productId))
-        );
+//        var query = List.of(
+//            new QueryFieldInfoVO("stock.company.id", Utils.getUUIDfromStr(companyId)),
+//            new QueryFieldInfoVO("product.id", Utils.getUUIDfromStr(productId))
+//        );
+        var query = new QueryFieldInfoVO("stock.company.id", Utils.getUUIDfromStr(companyId));
+
         // TODO
         //VALIDAR PAGINAÇÃO COM QF
         var movements = repository.findAllBy(query);

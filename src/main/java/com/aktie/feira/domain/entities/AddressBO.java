@@ -2,7 +2,7 @@ package com.aktie.feira.domain.entities;
 
 import java.time.LocalDateTime;
 
-import com.aktie.feira.domain.dtos.AddressDTO;
+import com.aktie.feira.domain.dtos.user.AddressDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;

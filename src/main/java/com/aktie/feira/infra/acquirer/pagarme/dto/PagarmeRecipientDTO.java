@@ -1,6 +1,6 @@
 package com.aktie.feira.infra.acquirer.pagarme.dto;
 
-import com.aktie.feira.domain.dtos.AddressDTO;
+import com.aktie.feira.domain.dtos.user.AddressDTO;
 
 public class PagarmeRecipientDTO {
 

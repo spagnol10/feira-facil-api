@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.PoiPaymentDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiPaymentDTO;
 import com.aktie.feira.domain.entities.PoiPaymentBO;
 
 /**

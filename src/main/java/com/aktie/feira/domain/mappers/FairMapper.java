@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.FairDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
 import com.aktie.feira.domain.entities.FairBO;
 import com.aktie.feira.domain.enums.EnumWeekDay;
 import com.aktie.feira.domain.vo.CreatedAtVO;

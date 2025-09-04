@@ -2,7 +2,7 @@ package com.aktie.feira.domain.usecases.user;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.UserMapper;
 import com.aktie.feira.domain.repositories.IUserRepository;

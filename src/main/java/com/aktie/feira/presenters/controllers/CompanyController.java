@@ -2,10 +2,10 @@ package com.aktie.feira.presenters.controllers;
 
 import org.eclipse.microprofile.jwt.Claim;
 
-import com.aktie.feira.domain.dtos.AcquirerConfigDTO;
-import com.aktie.feira.domain.dtos.CnpjDTO;
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.PoiEventDTO;
+import com.aktie.feira.domain.dtos.acquirer.AcquirerConfigDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiEventDTO;
 import com.aktie.feira.service.CompanyService;
 
 import jakarta.enterprise.context.RequestScoped;

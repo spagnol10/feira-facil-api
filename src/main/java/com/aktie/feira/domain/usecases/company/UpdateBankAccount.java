@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.company;
 
-import com.aktie.feira.domain.dtos.BankAccountDTO;
+import com.aktie.feira.domain.dtos.acquirer.BankAccountDTO;
 import com.aktie.feira.domain.mappers.BankAccountMapper;
 import com.aktie.feira.domain.repositories.IBankAccountRepository;
 

@@ -1,6 +1,6 @@
 package com.aktie.feira.infra.cnpj.mapper;
 
-import com.aktie.feira.domain.dtos.CnpjDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
 import com.aktie.feira.infra.cnpj.dto.ExternalCnpjDataDTO;
 
 public class CpnjExternalMapper {

@@ -1,6 +1,6 @@
 package com.aktie.feira.infra.acquirer.pagarme.mapper;
 
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeCustomerDTO;
 

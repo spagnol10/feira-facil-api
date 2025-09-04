@@ -3,7 +3,7 @@ package com.aktie.feira.infra.acquirer.pagarme.repositories;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 
-import com.aktie.feira.domain.dtos.AcquirerConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.AcquirerConfigDTO;
 import com.aktie.feira.domain.enums.EnumAcquirerStatus;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.external.IAcquirerRecipientClient;

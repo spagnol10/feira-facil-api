@@ -4,10 +4,10 @@ import java.util.List;
 
 import org.eclipse.microprofile.jwt.Claim;
 
-import com.aktie.feira.domain.dtos.CompleteRegisterUserDTO;
-import com.aktie.feira.domain.dtos.PreRegisterUserDTO;
-import com.aktie.feira.domain.dtos.SimplifiedUserDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.CompleteRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.PreRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.SimplifiedUserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.infra.utils.exception.AktieException;
 import com.aktie.feira.service.UserService;

@@ -3,10 +3,10 @@ package com.aktie.feira.service;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.CompleteRegisterUserDTO;
-import com.aktie.feira.domain.dtos.PreRegisterUserDTO;
-import com.aktie.feira.domain.dtos.SimplifiedUserDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.CompleteRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.PreRegisterUserDTO;
+import com.aktie.feira.domain.dtos.user.SimplifiedUserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.enums.EnumTokenCodeType;
 import com.aktie.feira.domain.usecases.user.CompleteRegisterUser;
 import com.aktie.feira.domain.usecases.user.DisableUser;

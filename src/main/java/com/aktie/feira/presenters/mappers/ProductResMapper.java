@@ -1,6 +1,6 @@
 package com.aktie.feira.presenters.mappers;
 
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.presenters.dtos.ProductResDTO;
 
 public class ProductResMapper {

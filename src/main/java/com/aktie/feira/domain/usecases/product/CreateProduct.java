@@ -1,14 +1,13 @@
 package com.aktie.feira.domain.usecases.product;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.ProductMapper;
 import com.aktie.feira.domain.repositories.IProductRepository;
 import com.aktie.feira.domain.repositories.external.ICdnClient;
 import com.aktie.feira.domain.utils.StringUtil;
-import com.aktie.feira.infra.cloudinary.repositories.CloudinaryCdnRepository;
 import com.aktie.feira.infra.utils.exception.AktieException;
 
 import java.math.BigDecimal;

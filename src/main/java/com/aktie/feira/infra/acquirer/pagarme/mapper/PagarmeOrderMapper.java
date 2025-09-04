@@ -3,7 +3,7 @@ package com.aktie.feira.infra.acquirer.pagarme.mapper;
 import java.math.BigDecimal;
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
 import com.aktie.feira.domain.utils.NumericUtil;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeOrderDTO;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeOrderItemDTO;

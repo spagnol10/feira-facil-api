@@ -6,11 +6,11 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
-import com.aktie.feira.domain.dtos.OrderItemDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
-import com.aktie.feira.domain.dtos.StockMovementDTO;
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
+import com.aktie.feira.domain.dtos.order.OrderItemDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.entities.OrderBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumOrderStatus;

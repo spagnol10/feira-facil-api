@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.stock;
 
-import com.aktie.feira.domain.dtos.StockDTO;
+import com.aktie.feira.domain.dtos.stock.StockDTO;
 import com.aktie.feira.domain.entities.StockBO;
 import com.aktie.feira.domain.mappers.StockMapper;
 import com.aktie.feira.domain.repositories.IStockRepository;
