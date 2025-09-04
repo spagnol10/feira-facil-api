@@ -12,10 +12,10 @@ public interface IProductRepository {
 
     ProductBO merge(ProductBO bo);
     
-    ProductBO findFirstBy(List<QueryFieldInfoVO> queryFieldInfoVOs);
+    ProductBO findFirstBy(List<QueryFieldInfoVO> query);
 
-    List<ProductBO> findAllBy(List<QueryFieldInfoVO> queryFieldInfoVOs);
+    List<ProductBO> findAllBy(List<QueryFieldInfoVO> query);
     
-    PageResultDTO<ProductBO> findAllPaged(List<QueryFieldInfoVO> queryFieldInfoVOs);
+    PageResultDTO<ProductBO> findAllPaged(List<QueryFieldInfoVO> query);
 
 }

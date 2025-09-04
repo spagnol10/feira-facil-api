@@ -35,10 +35,10 @@ public class PgStockMovement extends BaseEntity {
     @Enumerated(EnumType.STRING)
     @Column(name = "TYPE", nullable = false)
     private EnumMovementType type;
-
-    @Enumerated(EnumType.STRING)
-    @Column(name = "CATEGORY", nullable = false)
-    private EnumMovementCategory category;
+//
+//    @Enumerated(EnumType.STRING)
+//    @Column(name = "CATEGORY")
+//    private EnumMovementCategory category;
 
     @ManyToOne
     @JoinColumn(name = "PRODUCT_ID", nullable = false)
@@ -74,13 +74,13 @@ public class PgStockMovement extends BaseEntity {
         this.type = type;
     }
 
-    public EnumMovementCategory getCategory() {
-        return category;
-    }
-
-    public void setCategory(EnumMovementCategory category) {
-        this.category = category;
-    }
+//    public EnumMovementCategory getCategory() {
+//        return category;
+//    }
+//
+//    public void setCategory(EnumMovementCategory category) {
+//        this.category = category;
+//    }
 
     public PgProduct getProduct() {
         return product;

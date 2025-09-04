@@ -15,7 +15,7 @@ import com.aktie.feira.infra.utils.exception.AktieException;
  */
 public class CompleteRegisterUser {
 
-    private final IUserRepository repository;
+     final IUserRepository repository;
 
     public CompleteRegisterUser(IUserRepository repository) {
         this.repository = repository;

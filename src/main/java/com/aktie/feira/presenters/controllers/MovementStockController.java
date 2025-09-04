@@ -2,6 +2,7 @@ package com.aktie.feira.presenters.controllers;
 
 import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
 import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
+import com.aktie.feira.domain.dtos.utils.GenericFilterDTO;
 import com.aktie.feira.service.StockService;
 
 import jakarta.annotation.security.RolesAllowed;
@@ -14,7 +15,7 @@ import jakarta.ws.rs.core.Response;
  */
 @Path("api/v1/stock")
 @RolesAllowed({ "ADMIN", "SELLER" })
-public class StockController {
+public class MovementStockController {
 
     @Inject
     StockService service;
@@ -25,24 +26,35 @@ public class StockController {
                                    @HeaderParam("productId") String productId,
                                    StockMovementDTO movementDTO) {
 
-        service.moveStock(movementDTO, companyId, productId);
+        movementDTO.setCompanyId(companyId);
+        movementDTO.setProductId(productId);
+
+        service.moveStock(movementDTO);
 
         return Response.status(204).build();
     }
+
+//    @GET
+//    @Path("/movement/all")
+//    public Response listAllMovements(@HeaderParam("companyId") String companyId,
+//                                     @HeaderParam("companyId")String productId,
+//                                     @QueryParam("page") Integer page) {
+//
+//        var result = service.listAllStockMovements(companyId, productId, page);
+//
+//        return Response.ok(result).build();
+//    }
 
     @GET
     @Path("/movement/all")
     public Response listAllMovements(@HeaderParam("companyId") String companyId, @QueryParam("page") Integer page) {
 
-        var filter = new FilterProductDTO();
+        var filter = new GenericFilterDTO();
 
-        filter.setCategory(category);
         filter.setCompanyId(companyId);
-        filter.setName(name);
         filter.setPage(page);
-        filter.setInStock(inStock);
 
-        var result = service.listAllStockMovements(companyId, page);
+        var result = service.listAllStockMovements(filter);
 
         return Response.ok(result).build();
     }
