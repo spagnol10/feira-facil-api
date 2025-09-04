@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.smtp;
+package com.aktie.feira.infra.smtp.repositories;
 
 import com.aktie.feira.domain.strategy.IEmailStrategy;
 import com.aktie.feira.domain.utils.Utils;

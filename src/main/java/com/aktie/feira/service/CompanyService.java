@@ -15,7 +15,7 @@ import com.aktie.feira.domain.usecases.user.AddCompanyUser;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
-import com.aktie.feira.presenters.dtos.CreateCompanyResDTO;
+import com.aktie.feira.presenters.dtos.response.CreateCompanyResDTO;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
 

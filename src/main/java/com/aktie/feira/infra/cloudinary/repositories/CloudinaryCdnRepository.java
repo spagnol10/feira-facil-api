@@ -12,7 +12,7 @@ import org.jboss.logging.Logger;
 
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.external.ICdnClient;
-import com.aktie.feira.infra.cloudinary.RestClientCloudinary;
+import com.aktie.feira.infra.cloudinary.client.RestClientCloudinary;
 import com.aktie.feira.infra.utils.exception.AktieException;
 import com.aktie.feira.infra.utils.exception.WebApplicationExceptionConverter;
 

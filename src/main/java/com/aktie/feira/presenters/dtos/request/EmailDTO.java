@@ -1,4 +1,4 @@
-package com.aktie.feira.presenters.dtos;
+package com.aktie.feira.presenters.dtos.request;
 
 public class EmailDTO {
     private String email;

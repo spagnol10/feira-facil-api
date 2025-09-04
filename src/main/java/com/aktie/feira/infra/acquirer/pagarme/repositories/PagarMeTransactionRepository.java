@@ -7,7 +7,7 @@ import com.aktie.feira.domain.dtos.order.OrderDTO;
 import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.external.IAcquirerTrxClient;
-import com.aktie.feira.infra.acquirer.pagarme.RestClientPagarme;
+import com.aktie.feira.infra.acquirer.pagarme.client.RestClientPagarme;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeOrderStatusDTO;
 import com.aktie.feira.infra.acquirer.pagarme.mapper.PagarmeOrderMapper;
 import com.aktie.feira.infra.acquirer.pagarme.mapper.PagarmeSplitMapper;

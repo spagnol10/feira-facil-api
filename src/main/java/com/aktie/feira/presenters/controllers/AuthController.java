@@ -1,7 +1,7 @@
 package com.aktie.feira.presenters.controllers;
 
-import com.aktie.feira.presenters.dtos.LoginDTO;
-import com.aktie.feira.presenters.dtos.TokenDTO;
+import com.aktie.feira.presenters.dtos.request.LoginDTO;
+import com.aktie.feira.presenters.dtos.generic.TokenDTO;
 import com.aktie.feira.service.AuthService;
 
 import jakarta.inject.Inject;

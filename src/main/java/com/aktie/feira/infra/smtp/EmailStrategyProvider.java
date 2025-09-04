@@ -1,6 +1,10 @@
 package com.aktie.feira.infra.smtp;
 
 import com.aktie.feira.domain.strategy.IEmailStrategy;
+import com.aktie.feira.infra.smtp.enums.EnumEmailType;
+import com.aktie.feira.infra.smtp.repositories.ConfirmEmailStrategy;
+import com.aktie.feira.infra.smtp.repositories.ForgotPasswordStrategy;
+import com.aktie.feira.infra.smtp.repositories.PasswordResetedStrategy;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 

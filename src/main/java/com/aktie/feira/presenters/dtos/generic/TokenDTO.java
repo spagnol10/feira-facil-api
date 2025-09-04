@@ -1,4 +1,4 @@
-package com.aktie.feira.presenters.dtos;
+package com.aktie.feira.presenters.dtos.generic;
 
 /**
  * @author WSpagnol

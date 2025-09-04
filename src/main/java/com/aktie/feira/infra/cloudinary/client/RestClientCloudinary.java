@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.cloudinary;
+package com.aktie.feira.infra.cloudinary.client;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 

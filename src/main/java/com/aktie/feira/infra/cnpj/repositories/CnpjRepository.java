@@ -1,5 +1,6 @@
-package com.aktie.feira.infra.cnpj;
+package com.aktie.feira.infra.cnpj.repositories;
 
+import com.aktie.feira.infra.cnpj.client.RestClientCnpj;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 
 import com.aktie.feira.domain.dtos.utils.CnpjDTO;

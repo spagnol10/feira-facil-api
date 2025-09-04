@@ -15,8 +15,8 @@ import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.auth.TokenUtils;
 import com.aktie.feira.infra.utils.exception.AktieException;
-import com.aktie.feira.presenters.dtos.LoginDTO;
-import com.aktie.feira.presenters.dtos.TokenDTO;
+import com.aktie.feira.presenters.dtos.request.LoginDTO;
+import com.aktie.feira.presenters.dtos.generic.TokenDTO;
 
 import jakarta.enterprise.context.ApplicationScoped;
 

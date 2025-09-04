@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.acquirer.pagarme;
+package com.aktie.feira.infra.acquirer.pagarme.client;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 

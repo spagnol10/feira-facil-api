@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.notification.meta.repository;
+package com.aktie.feira.infra.notification.meta.repositories;
 
 import java.util.List;
 
@@ -8,7 +8,7 @@ import org.eclipse.microprofile.rest.client.inject.RestClient;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.ISendPhoneTokenRepository;
 import com.aktie.feira.domain.utils.ListUtil;
-import com.aktie.feira.infra.notification.meta.RestClientMeta;
+import com.aktie.feira.infra.notification.meta.client.RestClientMeta;
 import com.aktie.feira.infra.notification.meta.dto.ComponentDTO;
 import com.aktie.feira.infra.notification.meta.dto.LanguageDTO;
 import com.aktie.feira.infra.notification.meta.dto.ParameterDTO;

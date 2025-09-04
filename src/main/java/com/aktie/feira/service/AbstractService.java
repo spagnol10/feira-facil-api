@@ -8,8 +8,8 @@ import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.infra.acquirer.pagarme.repositories.PagarMeRecipientRepository;
 import com.aktie.feira.infra.acquirer.pagarme.repositories.PagarMeTransactionRepository;
-import com.aktie.feira.infra.cnpj.CnpjRepository;
-import com.aktie.feira.infra.notification.meta.repository.WhatsAppSendPhoneTokenRepository;
+import com.aktie.feira.infra.cnpj.repositories.CnpjRepository;
+import com.aktie.feira.infra.notification.meta.repositories.WhatsAppSendPhoneTokenRepository;
 import com.aktie.feira.infra.smtp.EmailStrategyProvider;
 import com.aktie.feira.infra.utils.ProfileUtils;
 

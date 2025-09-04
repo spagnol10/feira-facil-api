@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.cnpj;
+package com.aktie.feira.infra.cnpj.client;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 

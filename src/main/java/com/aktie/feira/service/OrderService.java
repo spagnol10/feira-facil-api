@@ -7,7 +7,7 @@ import com.aktie.feira.domain.usecases.order.CreateOrder;
 import com.aktie.feira.domain.usecases.order.FindOrderBy;
 import com.aktie.feira.domain.usecases.order.ListAllOrders;
 import com.aktie.feira.domain.usecases.order.ReverseOrder;
-import com.aktie.feira.presenters.dtos.OrderResDTO;
+import com.aktie.feira.presenters.dtos.response.OrderResDTO;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;

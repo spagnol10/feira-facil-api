@@ -1,4 +1,4 @@
-package com.aktie.feira.infra.smtp;
+package com.aktie.feira.infra.smtp.enums;
 
 import com.aktie.feira.domain.enums.IEnum;
 

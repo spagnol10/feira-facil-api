@@ -7,7 +7,7 @@ import com.aktie.feira.domain.dtos.acquirer.AcquirerConfigDTO;
 import com.aktie.feira.domain.enums.EnumAcquirerStatus;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.external.IAcquirerRecipientClient;
-import com.aktie.feira.infra.acquirer.pagarme.RestClientPagarme;
+import com.aktie.feira.infra.acquirer.pagarme.client.RestClientPagarme;
 import com.aktie.feira.infra.acquirer.pagarme.mapper.PagarmeCreateRecipientMapper;
 import com.aktie.feira.infra.utils.exception.AktieException;
 import com.aktie.feira.infra.utils.exception.WebApplicationExceptionConverter;
