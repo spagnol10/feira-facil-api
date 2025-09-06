@@ -1,6 +1,6 @@
 package com.aktie.feira.infra.acquirer.pagarme.mapper;
 
-import com.aktie.feira.domain.dtos.AntecipationConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.AntecipationConfigDTO;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeAutomaticAnticipationSettingsDTO;
 
 public class PagarmeAutomaticAnticipationSettingsMapper {

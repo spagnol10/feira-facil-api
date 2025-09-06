@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.split;
 
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.entities.SplitOrderBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.SplitOrderMapper;

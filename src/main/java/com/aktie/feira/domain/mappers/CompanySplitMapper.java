@@ -1,8 +1,8 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.AcquirerConfigDTO;
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.CompanySplitDTO;
+import com.aktie.feira.domain.dtos.acquirer.AcquirerConfigDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.company.CompanySplitDTO;
 import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.entities.CompanySplitBO;
 import com.aktie.feira.domain.enums.EnumExpirationTime;

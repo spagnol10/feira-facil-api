@@ -3,7 +3,7 @@ package com.aktie.feira.infra.database.postgres.repositories;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import com.aktie.feira.domain.dtos.PageResultDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.repositories.IProductRepository;
 import com.aktie.feira.domain.utils.ListUtil;

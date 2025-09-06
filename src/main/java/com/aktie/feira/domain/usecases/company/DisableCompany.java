@@ -4,7 +4,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.CompanyMapper;
 import com.aktie.feira.domain.repositories.ICompanyRepository;

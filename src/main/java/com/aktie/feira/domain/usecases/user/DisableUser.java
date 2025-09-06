@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.user;
 
-import com.aktie.feira.domain.dtos.UserDTO;
+import com.aktie.feira.domain.dtos.user.UserDTO;
 import com.aktie.feira.domain.mappers.UserMapper;
 import com.aktie.feira.domain.repositories.IUserRepository;
 

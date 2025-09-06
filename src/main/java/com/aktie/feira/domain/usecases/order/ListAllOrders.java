@@ -3,8 +3,8 @@ package com.aktie.feira.domain.usecases.order;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
-import com.aktie.feira.domain.dtos.PageResultDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.OrderMapper;
 import com.aktie.feira.domain.repositories.IOrderRepository;

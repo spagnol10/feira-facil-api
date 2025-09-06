@@ -2,7 +2,7 @@ package com.aktie.feira.domain.usecases.cnpj;
 
 import java.util.Objects;
 
-import com.aktie.feira.domain.dtos.CnpjDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.repositories.ICompanyRepository;
 import com.aktie.feira.domain.repositories.external.ICnpjClient;
@@ -12,7 +12,7 @@ import com.aktie.feira.infra.utils.exception.AktieException;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class FindCnpjData {
 

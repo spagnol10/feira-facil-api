@@ -9,7 +9,7 @@ import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
 
 /**
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class PerformValidation {
 

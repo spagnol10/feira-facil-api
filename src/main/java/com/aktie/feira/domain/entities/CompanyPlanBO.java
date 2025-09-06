@@ -9,7 +9,7 @@ import com.aktie.feira.domain.vo.CreatedAtVO;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public class CompanyPlanBO {
 

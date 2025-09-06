@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.sales;
 
-import com.aktie.feira.domain.dtos.SalePeriodDTO;
+import com.aktie.feira.domain.dtos.sales.SalePeriodDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.SalesPeriodMapper;
 import com.aktie.feira.domain.repositories.ISalePeriodRepository;

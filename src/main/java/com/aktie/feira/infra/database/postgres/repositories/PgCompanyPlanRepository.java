@@ -15,7 +15,7 @@ import jakarta.enterprise.context.ApplicationScoped;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 @ApplicationScoped
 public class PgCompanyPlanRepository implements ICompanyPlanRepository {

@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.ConfirmTokenDTO;
+import com.aktie.feira.domain.dtos.user.ConfirmTokenDTO;
 import com.aktie.feira.domain.entities.TokenBO;
 import com.aktie.feira.domain.vo.UuidVO;
 

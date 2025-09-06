@@ -1,6 +1,6 @@
 package com.aktie.feira.presenters.controllers;
 
-import com.aktie.feira.domain.dtos.SalePeriodDTO;
+import com.aktie.feira.domain.dtos.sales.SalePeriodDTO;
 import com.aktie.feira.service.SalePeriodService;
 
 import jakarta.annotation.security.RolesAllowed;

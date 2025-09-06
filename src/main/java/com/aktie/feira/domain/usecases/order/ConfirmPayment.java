@@ -3,9 +3,9 @@ package com.aktie.feira.domain.usecases.order;
 import java.math.BigDecimal;
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.CardTransactionDTO;
-import com.aktie.feira.domain.dtos.SlitOrderRulesDTO;
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.acquirer.CardTransactionDTO;
+import com.aktie.feira.domain.dtos.order.SlitOrderRulesDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.entities.OrderBO;
 import com.aktie.feira.domain.mappers.CardTransactionMapper;
 import com.aktie.feira.domain.repositories.IOrderRepository;

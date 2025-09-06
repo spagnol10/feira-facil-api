@@ -1,25 +1,35 @@
 package com.aktie.feira.service;
 
-import java.util.List;
-import java.util.Objects;
-import java.util.UUID;
-
-import com.aktie.feira.domain.dtos.PageResultDTO;
-import com.aktie.feira.domain.dtos.StockDTO;
-import com.aktie.feira.domain.dtos.StockMovementDTO;
+import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
+import com.aktie.feira.domain.dtos.utils.GenericFilterDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
+import com.aktie.feira.domain.dtos.stock.StockDTO;
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
+import com.aktie.feira.domain.mappers.StockMovementMapper;
 import com.aktie.feira.domain.usecases.company.FindCompanyBy;
 import com.aktie.feira.domain.usecases.movement.CreateStockMovement;
 import com.aktie.feira.domain.usecases.movement.FindStockMovements;
+import com.aktie.feira.domain.usecases.movement.ListAllMovements;
 import com.aktie.feira.domain.usecases.stock.CreateStock;
 import com.aktie.feira.domain.usecases.stock.FindStockByCompanyId;
+import com.aktie.feira.domain.utils.ListUtil;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.database.postgres.model.PgStockMovement;
 import com.aktie.feira.infra.utils.exception.AktieException;
-
+import com.aktie.feira.presenters.dtos.response.ProductResDTO;
+import com.aktie.feira.presenters.dtos.response.StockMovementResponseDTO;
+import com.aktie.feira.presenters.mappers.ProductResMapper;
+import com.aktie.feira.presenters.mappers.StockMovementResMapper;
+import com.cloudinary.utils.StringUtils;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Objects;
+import java.util.UUID;
 
 /**
  * @author WSpagnol
@@ -67,39 +77,41 @@ public class StockService extends AbstractService {
         return createStockMovement.execute(movementDTO);
     }
 
-    public PageResultDTO<PgStockMovement> listAllStockMovements(String companyId, String productId, Integer page) {
+    public PageResultDTO<StockMovementResponseDTO> listAllStockMovements(GenericFilterDTO filter) {
 
-        if (companyId == null || companyId.isBlank()) {
+        if (StringUtils.isEmpty(filter.getCompanyId())) {
             throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "ID da empresa");
         }
 
-        if (Objects.isNull(page)) {
-            page = 1;
+        if (Objects.isNull(filter.getPage())) {
+            filter.setPage(1);
         }
 
-        if (page <= 0) {
+        if (filter.getPage() <= 0) {
             throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "page deve ser maior que 0");
         }
 
         var findStockBy = new FindStockByCompanyId(pgStockRepo);
-        var stock = findStockBy.execute(companyId);
+        var stock = findStockBy.execute(filter.getCompanyId());
 
         if (stock == null) {
             throw new AktieException(EnumErrorCode.OBJETO_NAO_ENCONTRADO, "Estoque");
         }
 
-        var findMovements = new FindStockMovements(pgStockMovRepo);
-        var movements = findMovements.execute(companyId, productId, page);
+        var listAllMovements = new ListAllMovements(pgStockMovRepo);
+        var pagebleResponse = listAllMovements.execute(filter);
 
         // TODO refatorar para consulta paginada - PageResultDTO
-        if (movements.isEmpty()) {
-            return new PageResultDTO<>(List.of(), page, 0, 0);
+
+        if (ListUtil.isNotNullOrEmpty(pagebleResponse.getData())) {
+            var response = pagebleResponse.getData().stream()
+                    .map(StockMovementResMapper::toRestDTO)
+                    .toList();
+
+            return new PageResultDTO<StockMovementResponseDTO>(pagebleResponse, response);
         }
 
-        var totalItems = movements.size();
-        var totalPages = (int) Math.ceil((double) totalItems / 8);
-
-        return new PageResultDTO<>(movements, page, totalItems, totalPages);
+        return new PageResultDTO<StockMovementResponseDTO>(pagebleResponse, new ArrayList<>());
     }
 
 }

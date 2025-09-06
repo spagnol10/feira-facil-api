@@ -3,7 +3,7 @@ package com.aktie.feira.domain.enums;
 import com.aktie.feira.utils.EnumUtil;
 
 /**
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public enum EnumPlanStatus implements IEnum {
 

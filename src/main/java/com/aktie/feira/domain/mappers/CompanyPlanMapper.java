@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.CompanyPlanDTO;
+import com.aktie.feira.domain.dtos.company.CompanyPlanDTO;
 import com.aktie.feira.domain.entities.CompanyPlanBO;
 import com.aktie.feira.domain.enums.EnumExpirationTime;
 import com.aktie.feira.domain.enums.EnumPlanStatus;

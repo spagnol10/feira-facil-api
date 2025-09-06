@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.AddressDTO;
+import com.aktie.feira.domain.dtos.user.AddressDTO;
 import com.aktie.feira.domain.entities.AddressBO;
 import com.aktie.feira.domain.vo.UuidVO;
 

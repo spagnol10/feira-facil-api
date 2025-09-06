@@ -1,8 +1,8 @@
 package com.aktie.feira.service;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.FairDTO;
-import com.aktie.feira.domain.dtos.SalePeriodDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
+import com.aktie.feira.domain.dtos.sales.SalePeriodDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.usecases.company.FindCompanyBy;
 import com.aktie.feira.domain.usecases.fair.FindFairBy;

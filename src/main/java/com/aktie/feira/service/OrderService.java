@@ -1,13 +1,13 @@
 package com.aktie.feira.service;
 
-import com.aktie.feira.domain.dtos.OrderDTO;
-import com.aktie.feira.domain.dtos.PageResultDTO;
+import com.aktie.feira.domain.dtos.order.OrderDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.domain.usecases.order.CloseOrder;
 import com.aktie.feira.domain.usecases.order.CreateOrder;
 import com.aktie.feira.domain.usecases.order.FindOrderBy;
 import com.aktie.feira.domain.usecases.order.ListAllOrders;
 import com.aktie.feira.domain.usecases.order.ReverseOrder;
-import com.aktie.feira.presenters.dtos.OrderResDTO;
+import com.aktie.feira.presenters.dtos.response.OrderResDTO;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;

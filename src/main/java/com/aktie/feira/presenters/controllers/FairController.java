@@ -2,7 +2,7 @@ package com.aktie.feira.presenters.controllers;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.FairDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
 import com.aktie.feira.service.FairService;
 
 import jakarta.annotation.security.RolesAllowed;

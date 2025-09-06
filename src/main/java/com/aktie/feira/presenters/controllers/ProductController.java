@@ -1,8 +1,8 @@
 package com.aktie.feira.presenters.controllers;
 
-import com.aktie.feira.domain.dtos.FilterProductDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
-import com.aktie.feira.presenters.dtos.ProductResDTO;
+import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
+import com.aktie.feira.presenters.dtos.response.ProductResDTO;
 import com.aktie.feira.service.ProductService;
 
 import jakarta.annotation.security.RolesAllowed;

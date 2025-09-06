@@ -1,7 +1,7 @@
 package com.aktie.feira.service;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.usecases.company.FindCompanyBy;
 import com.aktie.feira.domain.usecases.split.CreateSplitOrderRule;

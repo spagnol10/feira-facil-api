@@ -3,8 +3,8 @@ package com.aktie.feira.domain.usecases.product;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.ProductMapper;

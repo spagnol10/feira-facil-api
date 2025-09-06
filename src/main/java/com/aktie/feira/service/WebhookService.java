@@ -4,7 +4,7 @@ import java.time.LocalDateTime;
 
 import org.jboss.logging.Logger;
 
-import com.aktie.feira.domain.dtos.CardTransactionDTO;
+import com.aktie.feira.domain.dtos.acquirer.CardTransactionDTO;
 import com.aktie.feira.domain.enums.EnumCardTransactionStatus;
 import com.aktie.feira.domain.usecases.company.ConfirmRecipientRegister;
 import com.aktie.feira.domain.usecases.order.ConfirmPayment;

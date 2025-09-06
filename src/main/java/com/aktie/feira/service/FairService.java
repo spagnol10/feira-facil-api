@@ -2,7 +2,7 @@ package com.aktie.feira.service;
 
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.FairDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.usecases.fair.CreateFair;
 import com.aktie.feira.domain.usecases.fair.DisableFair;

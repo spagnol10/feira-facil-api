@@ -2,7 +2,7 @@ package com.aktie.feira.infra.acquirer.pagarme.mapper;
 
 import java.util.ArrayList;
 
-import com.aktie.feira.domain.dtos.SplitOrderDTO;
+import com.aktie.feira.domain.dtos.order.SplitOrderDTO;
 import com.aktie.feira.domain.utils.NumericUtil;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeSplitDTO;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeSplitRuleDTO;

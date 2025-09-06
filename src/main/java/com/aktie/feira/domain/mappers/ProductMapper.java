@@ -3,7 +3,7 @@ package com.aktie.feira.domain.mappers;
 import java.math.BigDecimal;
 import java.util.Objects;
 
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.entities.StockMovementBO;
 import com.aktie.feira.domain.vo.UuidVO;

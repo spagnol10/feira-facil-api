@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.FilterProductDTO;
-import com.aktie.feira.domain.dtos.PageResultDTO;
-import com.aktie.feira.domain.dtos.ProductDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
+import com.aktie.feira.domain.dtos.utils.PageResultDTO;
+import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.usecases.company.FindCompanyBy;
 import com.aktie.feira.domain.usecases.product.CreateProduct;
@@ -17,7 +17,7 @@ import com.aktie.feira.domain.usecases.product.UpdateProduct;
 import com.aktie.feira.domain.utils.ListUtil;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
-import com.aktie.feira.presenters.dtos.ProductResDTO;
+import com.aktie.feira.presenters.dtos.response.ProductResDTO;
 import com.aktie.feira.presenters.mappers.ProductResMapper;
 
 import jakarta.enterprise.context.ApplicationScoped;
@@ -34,7 +34,9 @@ public class ProductService extends AbstractService {
 
         var company = findCompany(companyId);
 
-        return new CreateProduct(pgProductRepo).execute(company, productDTO);
+        var createProduct = new CreateProduct(pgProductRepo, cloudinaryCdnRepo);
+
+        return createProduct.execute(company, productDTO, defaultProductImageUrl);
 
     }
 

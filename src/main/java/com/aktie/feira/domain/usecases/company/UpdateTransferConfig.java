@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.company;
 
-import com.aktie.feira.domain.dtos.TransferConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.TransferConfigDTO;
 import com.aktie.feira.domain.entities.TransferConfigBO;
 import com.aktie.feira.domain.mappers.TransferConfigMapper;
 import com.aktie.feira.domain.repositories.ITransferConfigRepository;

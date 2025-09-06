@@ -1,20 +1,21 @@
 package com.aktie.feira.service;
 
-import com.aktie.feira.domain.dtos.AcquirerConfigDTO;
-import com.aktie.feira.domain.dtos.CnpjDTO;
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.PoiEventDTO;
+import com.aktie.feira.domain.dtos.acquirer.AcquirerConfigDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiEventDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumPlanType;
 import com.aktie.feira.domain.usecases.cnpj.FindCnpjData;
 import com.aktie.feira.domain.usecases.company.*;
 import com.aktie.feira.domain.usecases.fair.ListFairBy;
 import com.aktie.feira.domain.usecases.split.CreateCompanySplit;
+import com.aktie.feira.domain.usecases.stock.CreateStock;
 import com.aktie.feira.domain.usecases.user.AddCompanyUser;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
-import com.aktie.feira.presenters.dtos.CreateCompanyResDTO;
+import com.aktie.feira.presenters.dtos.response.CreateCompanyResDTO;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.transaction.Transactional;
 
@@ -34,16 +35,21 @@ public class CompanyService extends AbstractService {
         var create = new CreateCompany(pgCompanyRepo, pgFairRepo);
         var addUserToCompany = new AddCompanyUser(pgUserRepo);
         var addCompanyPlan = new AddCompanyPlan(pgCompanyRepo, pgCompanyPlanRepository);
+        var createStock = new CreateStock(pgStockRepo);
 
         //TODO - FRONT DEVE ENVIAR O CODIGO DO PLANO SELECIONADO
-//        dto.setPlan(null);
+        dto.setPlan(null);
 
         var createdCompany = create.execute(dto);
 
         addUserToCompany.execute(createdCompany, strUserId);
 
         //TODO - PARA DAI AQUI ADICIONAR O PLANO SELECIONADO HA EMPRESA
-        addCompanyPlan.execute(createdCompany.getId(), EnumPlanType.TRIAL);
+        addCompanyPlan.execute(createdCompany.getId(), EnumPlanType.WITH_POS_SUBSCRIPTION);
+
+
+        //CRIAR STOCK AO CRIAR A EMPRESA
+        createStock.execute(createdCompany);
 
         return new CreateCompanyResDTO(
                 createdCompany.getId(),

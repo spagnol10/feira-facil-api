@@ -1,5 +1,6 @@
 package com.aktie.feira.domain.dtos;
 
+import com.aktie.feira.domain.dtos.acquirer.*;
 import com.aktie.feira.domain.enums.EnumAcquirerStatus;
 import org.junit.jupiter.api.Test;
 

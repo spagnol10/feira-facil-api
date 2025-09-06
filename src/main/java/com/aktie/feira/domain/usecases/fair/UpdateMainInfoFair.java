@@ -3,7 +3,7 @@ package com.aktie.feira.domain.usecases.fair;
 import java.util.List;
 import java.util.UUID;
 
-import com.aktie.feira.domain.dtos.FairDTO;
+import com.aktie.feira.domain.dtos.fair.FairDTO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.enums.EnumWeekDay;
 import com.aktie.feira.domain.mappers.AddressMapper;

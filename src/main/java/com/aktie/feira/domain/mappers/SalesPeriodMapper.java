@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.SalePeriodDTO;
+import com.aktie.feira.domain.dtos.sales.SalePeriodDTO;
 import com.aktie.feira.domain.entities.SalePeriodBO;
 
 /**

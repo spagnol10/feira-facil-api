@@ -3,7 +3,7 @@ package com.aktie.feira.infra.acquirer.pagarme.mapper;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
-import com.aktie.feira.domain.dtos.CompanyOwnerDTO;
+import com.aktie.feira.domain.dtos.company.CompanyOwnerDTO;
 import com.aktie.feira.domain.utils.NumericUtil;
 import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeManagingPartnerDTO;

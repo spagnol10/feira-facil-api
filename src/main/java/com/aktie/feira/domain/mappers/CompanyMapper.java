@@ -4,8 +4,8 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import com.aktie.feira.domain.dtos.CompanyDTO;
-import com.aktie.feira.domain.dtos.UserCompanyDTO;
+import com.aktie.feira.domain.dtos.company.CompanyDTO;
+import com.aktie.feira.domain.dtos.user.UserCompanyDTO;
 import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.utils.ListUtil;
 import com.aktie.feira.domain.vo.UuidVO;

@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.usecases.company;
 
-import com.aktie.feira.domain.dtos.PoiEventDTO;
+import com.aktie.feira.domain.dtos.acquirer.PoiEventDTO;
 import com.aktie.feira.domain.entities.PoiEventBO;
 import com.aktie.feira.domain.mappers.PoiEventMapper;
 import com.aktie.feira.domain.repositories.IPoiEventRepository;

@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.CardTransactionDTO;
+import com.aktie.feira.domain.dtos.acquirer.CardTransactionDTO;
 import com.aktie.feira.domain.entities.CardTransactionBO;
 
 /**

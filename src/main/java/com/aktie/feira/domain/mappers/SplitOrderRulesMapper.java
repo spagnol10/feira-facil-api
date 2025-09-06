@@ -1,6 +1,6 @@
 package com.aktie.feira.domain.mappers;
 
-import com.aktie.feira.domain.dtos.SlitOrderRulesDTO;
+import com.aktie.feira.domain.dtos.order.SlitOrderRulesDTO;
 import com.aktie.feira.domain.entities.SplitOrderRulesBO;
 
 public class SplitOrderRulesMapper {

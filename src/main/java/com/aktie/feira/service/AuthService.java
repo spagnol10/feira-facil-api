@@ -15,8 +15,8 @@ import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.auth.TokenUtils;
 import com.aktie.feira.infra.utils.exception.AktieException;
-import com.aktie.feira.presenters.dtos.LoginDTO;
-import com.aktie.feira.presenters.dtos.TokenDTO;
+import com.aktie.feira.presenters.dtos.request.LoginDTO;
+import com.aktie.feira.presenters.dtos.generic.TokenDTO;
 
 import jakarta.enterprise.context.ApplicationScoped;
 
@@ -31,17 +31,17 @@ public class AuthService extends AbstractService {
     public TokenDTO genToken(LoginDTO dto) {
 
         if (dto == null) {
-            throw new AktieException(EnumErrorCode.OBJETO_OBRIGATORIO, "dados login");
+            throw new AktieException(EnumErrorCode.OBJETO_OBRIGATORIO, "Dados login");
         }
 
         var formattedPhone = StringUtil.onlyNumbers(dto.phone());
 
         if (StringUtil.isNullOrEmpty(formattedPhone)) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "telefone");
+            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Telefone");
         }
 
         if (StringUtil.isNullOrEmpty(dto.password())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "password");
+            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "Password");
         }
 
         var findUserBy = new FindUserBy(pgUserRepo);

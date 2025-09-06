@@ -1,10 +1,10 @@
 package com.aktie.feira.domain.repositories.external;
 
-import com.aktie.feira.domain.dtos.CnpjDTO;
+import com.aktie.feira.domain.dtos.utils.CnpjDTO;
 
 /**
  * 
- * @author SRamos
+ * @author Wellynton Spagnol
  */
 public interface ICnpjClient {
 

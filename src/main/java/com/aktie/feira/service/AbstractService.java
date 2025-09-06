@@ -1,5 +1,6 @@
 package com.aktie.feira.service;
 
+import com.aktie.feira.infra.cloudinary.repositories.CloudinaryCdnRepository;
 import com.aktie.feira.infra.database.postgres.repositories.*;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 
@@ -7,8 +8,8 @@ import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.infra.acquirer.pagarme.repositories.PagarMeRecipientRepository;
 import com.aktie.feira.infra.acquirer.pagarme.repositories.PagarMeTransactionRepository;
-import com.aktie.feira.infra.cnpj.CnpjRepository;
-import com.aktie.feira.infra.notification.meta.repository.WhatsAppSendPhoneTokenRepository;
+import com.aktie.feira.infra.cnpj.repositories.CnpjRepository;
+import com.aktie.feira.infra.notification.meta.repositories.WhatsAppSendPhoneTokenRepository;
 import com.aktie.feira.infra.smtp.EmailStrategyProvider;
 import com.aktie.feira.infra.utils.ProfileUtils;
 
@@ -87,6 +88,12 @@ public abstract class AbstractService {
 
     @Inject
     PgCompanySplitRepository companySplitRepository;
+
+    @Inject
+    CloudinaryCdnRepository cloudinaryCdnRepo;
+
+    @ConfigProperty(name = "default.product.image.url")
+    protected String defaultProductImageUrl;
 
     @ConfigProperty(name = "local.key")
     protected String localKey;

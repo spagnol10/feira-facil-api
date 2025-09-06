@@ -1,6 +1,6 @@
 package com.aktie.feira.infra.acquirer.pagarme.mapper;
 
-import com.aktie.feira.domain.dtos.TransferConfigDTO;
+import com.aktie.feira.domain.dtos.acquirer.TransferConfigDTO;
 import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeTransferSettingsDTO;
 
 public class PagarmeTransferSettingsMapper {
