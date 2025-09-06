@@ -119,9 +119,9 @@ public class CreateStockMovement {
     
     private void validateFields(StockMovementDTO dto) {
         
-        if (Objects.isNull(dto.getType())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "tipo");
-        }
+//        if (Objects.isNull(dto.getType())) {
+//            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "tipo");
+//        }
 
         if (Objects.isNull(dto.getQuantity())) {
             throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "quantidade");
@@ -131,13 +131,13 @@ public class CreateStockMovement {
             throw new AktieException(EnumErrorCode.VALOR_SUPERIOR_ZERO, "quantidade");
         }
 
-        if (StringUtil.isNullOrEmpty(dto.getProductId())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "id produto");
-        }
-
-        if (StringUtil.isNullOrEmpty(dto.getCompanyId())) {
-            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "id empresa");
-        }
+//        if (StringUtil.isNullOrEmpty(dto.getProductId())) {
+//            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "id produto");
+//        }
+//
+//        if (StringUtil.isNullOrEmpty(dto.getCompanyId())) {
+//            throw new AktieException(EnumErrorCode.CAMPO_OBRIGATORIO, "id empresa");
+//        }
 
     }
 }
