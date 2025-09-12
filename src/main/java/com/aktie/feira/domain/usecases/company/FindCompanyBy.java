@@ -7,6 +7,7 @@ import com.aktie.feira.domain.entities.CompanyBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
 import com.aktie.feira.domain.mappers.CompanyMapper;
 import com.aktie.feira.domain.repositories.ICompanyRepository;
+import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
 

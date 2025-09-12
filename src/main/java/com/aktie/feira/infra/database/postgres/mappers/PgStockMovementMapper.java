@@ -18,6 +18,7 @@ public class PgStockMovementMapper {
         entity.setQuantity(bo.getQuantity());
         entity.setBalance(bo.getBalance());
         entity.setStock(PgStockMapper.toEntity(bo.getStock()));
+        entity.setCreatedAt(bo.getCreatedAt());
 
         return entity;
     }
@@ -32,6 +33,7 @@ public class PgStockMovementMapper {
                 .withBalance(entity.getBalance())
                 .withStock(PgStockMapper.toDomain(entity.getStock()))
                 .withQuantity(entity.getQuantity())
+                .withCreatedAt(entity.getCreatedAt())
                 .build();
     }
 }

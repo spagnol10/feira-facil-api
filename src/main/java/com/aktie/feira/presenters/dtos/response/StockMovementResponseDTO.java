@@ -1,6 +1,5 @@
 package com.aktie.feira.presenters.dtos.response;
 
-import com.aktie.feira.domain.dtos.product.ProductDTO;
 import com.aktie.feira.domain.enums.EnumMovementType;
 
 import java.math.BigDecimal;
@@ -12,7 +11,7 @@ public record StockMovementResponseDTO (
         ProductLightDTO product,
         BigDecimal balance,
         BigDecimal quantity,
-        LocalDateTime createdAt
+        String createdAt
 ){
 
 }

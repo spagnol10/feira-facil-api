@@ -1,6 +1,8 @@
 package com.aktie.feira.domain.usecases.movement;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.time.ZoneId;
 import java.util.List;
 import java.util.Objects;
 
@@ -56,7 +58,7 @@ public class CreateStockMovement {
 
         var lastMoviment = stockMovRepo.findFirstBy(query);
 
-        if (EnumMovementType.OUT.equals(movement.getType())) {
+        if (EnumMovementType.SAIDA.equals(movement.getType())) {
 
             if (Objects.isNull(lastMoviment)) {
                 throw new AktieException(EnumErrorCode.PRODUTO_SEM_MOVIMENTO);
@@ -74,6 +76,7 @@ public class CreateStockMovement {
             movement.setBalance(updatedBalance);
             movement.setProduct(ProductMapper.fromMovementToDTO(lastMoviment));
             movement.setStock(StockMapper.toDTO(stock));
+            movement.setCreatedAt(LocalDateTime.now(ZoneId.of("America/Sao_Paulo")));
 
             var createdBO = stockMovRepo.create(StockMovementMapper.toBO(movement));
 
@@ -101,6 +104,7 @@ public class CreateStockMovement {
 
         movement.setBalance(balance);
         movement.setStock(StockMapper.toDTO(stock));
+        movement.setCreatedAt(LocalDateTime.now(ZoneId.of("America/Sao_Paulo")));
 
         var createdBO = stockMovRepo.create(StockMovementMapper.toBO(movement));
 
