@@ -1,11 +1,5 @@
 package com.aktie.feira.domain.usecases.movement;
 
-import java.math.BigDecimal;
-import java.time.LocalDateTime;
-import java.time.ZoneId;
-import java.util.List;
-import java.util.Objects;
-
 import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.entities.StockBO;
 import com.aktie.feira.domain.enums.EnumErrorCode;
@@ -16,11 +10,17 @@ import com.aktie.feira.domain.mappers.StockMovementMapper;
 import com.aktie.feira.domain.repositories.IProductRepository;
 import com.aktie.feira.domain.repositories.IStockMovementRepository;
 import com.aktie.feira.domain.repositories.IStockRepository;
+import com.aktie.feira.domain.utils.ListUtil;
 import com.aktie.feira.domain.utils.NumericUtil;
-import com.aktie.feira.domain.utils.StringUtil;
 import com.aktie.feira.domain.utils.Utils;
 import com.aktie.feira.domain.vo.QueryFieldInfoVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.time.ZoneId;
+import java.util.List;
+import java.util.Objects;
 
 /**
  * @author WSpagnol
@@ -56,7 +56,8 @@ public class CreateStockMovement {
             throw new AktieException(EnumErrorCode.OBJETO_NAO_ENCONTRADO_FILTROS, "estoque", "id empresa");
         }
 
-        var lastMoviment = stockMovRepo.findFirstBy(query);
+        //yodo
+        var lastMoviment = ListUtil.first(stockMovRepo.findLastMovBy(query));;
 
         if (EnumMovementType.SAIDA.equals(movement.getType())) {
 

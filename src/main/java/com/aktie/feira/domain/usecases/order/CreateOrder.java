@@ -1,11 +1,5 @@
 package com.aktie.feira.domain.usecases.order;
 
-import java.math.BigDecimal;
-import java.util.List;
-import java.util.Map;
-import java.util.Objects;
-import java.util.stream.Collectors;
-
 import com.aktie.feira.domain.dtos.order.OrderDTO;
 import com.aktie.feira.domain.dtos.order.OrderItemDTO;
 import com.aktie.feira.domain.dtos.product.ProductDTO;
@@ -23,13 +17,15 @@ import com.aktie.feira.domain.repositories.ISalePeriodRepository;
 import com.aktie.feira.domain.repositories.IStockMovementRepository;
 import com.aktie.feira.domain.repositories.IUserRepository;
 import com.aktie.feira.domain.repositories.external.IAcquirerTrxClient;
-import com.aktie.feira.domain.utils.EnumUtil;
-import com.aktie.feira.domain.utils.ListUtil;
-import com.aktie.feira.domain.utils.NumericUtil;
-import com.aktie.feira.domain.utils.StringUtil;
-import com.aktie.feira.domain.utils.Utils;
+import com.aktie.feira.domain.utils.*;
 import com.aktie.feira.domain.vo.UuidVO;
 import com.aktie.feira.infra.utils.exception.AktieException;
+
+import java.math.BigDecimal;
+import java.util.List;
+import java.util.Map;
+import java.util.Objects;
+import java.util.stream.Collectors;
 
 /**
  * @author WSpagnol
@@ -43,8 +39,8 @@ public class CreateOrder {
     private final IAcquirerTrxClient acquirerTrxRepo;
 
     public CreateOrder(IOrderRepository orderRepo, ISalePeriodRepository salePeriodRepo,
-            IStockMovementRepository stockMovRepo, IUserRepository userRepo,
-            IAcquirerTrxClient acquirerTrxRepo) {
+                       IStockMovementRepository stockMovRepo, IUserRepository userRepo,
+                       IAcquirerTrxClient acquirerTrxRepo) {
         this.orderRepo = orderRepo;
         this.salePeriodRepo = salePeriodRepo;
         this.userRepo = userRepo;
@@ -56,7 +52,7 @@ public class CreateOrder {
 
         validate(dto);
 
-        var customer = findCustomer(dto.getCustomerId());
+        var customer = findCustomer("86026f95-3bec-452a-88ba-822e1d888802");
 
         var itensWithProducts = addProductsInItems(dto);
 
