@@ -39,15 +39,6 @@ public class OrderService extends AbstractService {
     public OrderResDTO findById(String orderId) {
         var orderDTO = new FindOrderBy(pgOrderRepo).execute(orderId);
 
-        //Foi feito dessa maneira para simular localmente a notificaçao da PagaMe
-        try {
-            Thread.sleep(5000);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
-
-        orderDTO.setStatus(EnumOrderStatus.PAID);
-
         return new OrderResDTO(orderDTO.getId(), orderDTO.getStatus());
     }
 

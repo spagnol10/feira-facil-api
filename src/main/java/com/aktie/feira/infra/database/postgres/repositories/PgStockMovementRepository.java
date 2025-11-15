@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.stream.Collectors;
 
+import com.aktie.feira.domain.dtos.StockMovementViewDTO;
 import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.entities.StockMovementBO;
@@ -20,12 +21,17 @@ import com.aktie.feira.infra.database.postgres.model.PgStockMovement;
 
 import io.quarkus.panache.common.Sort;
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.inject.Inject;
+import jakarta.persistence.EntityManager;
 
 /**
  * @author WSpagnol
  */
 @ApplicationScoped
 public class PgStockMovementRepository implements IStockMovementRepository {
+
+    @Inject
+    EntityManager entityManager;
 
     @Override
     public StockMovementBO create(StockMovementBO bo) {
@@ -130,6 +136,62 @@ public class PgStockMovementRepository implements IStockMovementRepository {
 
         // 6. Retornar PageResultDTO
         return new PageResultDTO<>(movements, totalPages, totalItems, pageIndex + 1);
+    }
+
+
+    public List<StockMovementViewDTO> findAllWithDetails(String status) {
+        String sql = """
+        SELECT
+            sm.id                    AS movement_id,
+            sm.type                  AS movement_type,
+            sm.quantity              AS movement_quantity,
+            sm.balance               AS movement_balance,
+            sm.created_at            AS movement_date,
+            p.name                   AS product_name,
+            s.id                     AS stock_id,
+            c.company_name           AS company_name,
+            o.id                     AS order_id,
+            o.status                 AS order_status,
+            o.discount               AS order_discount,
+            o.increase               AS order_increase,
+            o.acquirer_transaction_id AS acquirer_transaction_id,
+            u.id                     AS user_id,
+            u.name                   AS customer_name,
+            u.email                  AS customer_email
+        FROM ff_stock_movement sm
+                 JOIN ff_product p ON sm.product_id = p.id
+                 JOIN ff_stock s ON sm.stock_id = s.id
+                 JOIN ff_company c ON s.company_id = c.id
+                 LEFT JOIN ff_order o ON o.company_id = s.company_id
+                 LEFT JOIN ff_user u ON o.customer_id = u.id
+        WHERE (:status IS NULL OR o.status = :status)
+        ORDER BY sm.created_at DESC
+        """;
+
+        @SuppressWarnings("unchecked")
+        List<Object[]> results = entityManager
+                .createNativeQuery(sql)
+                .setParameter("status", status)
+                .getResultList();
+
+        return results.stream().map(r -> new StockMovementViewDTO(
+                (Integer) r[0],
+                (String) r[1],
+                (java.math.BigDecimal) r[2],
+                (java.math.BigDecimal) r[3],
+                r[4] == null ? null : ((java.sql.Timestamp) r[4]).toLocalDateTime(),
+                (String) r[5],
+                (Integer) r[6],
+                (String) r[7],
+                (java.util.UUID) r[8],
+                (String) r[9],
+                (java.math.BigDecimal) r[10],
+                (java.math.BigDecimal) r[11],
+                (String) r[12],
+                (java.util.UUID) r[13],
+                (String) r[14],
+                (String) r[15]
+        )).toList();
     }
 
 

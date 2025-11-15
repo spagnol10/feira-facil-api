@@ -56,7 +56,7 @@ public class CreateStockMovement {
             throw new AktieException(EnumErrorCode.OBJETO_NAO_ENCONTRADO_FILTROS, "estoque", "id empresa");
         }
 
-        //yodo
+        //todo
         var lastMoviment = ListUtil.first(stockMovRepo.findLastMovBy(query));;
 
         if (EnumMovementType.SAIDA.equals(movement.getType())) {

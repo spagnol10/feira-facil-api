@@ -1,4 +1,3 @@
-
 INSERT INTO ff_product (
     id, created_at, disabled_at, updated_at, category, code, cost_price, description, image_url,
     is_active, measurement_type, measurement_unit, "name", selling_price, company_id
@@ -18,7 +17,7 @@ VALUES (
            'QUANTIDADE',
            'Beterraba',
            2.50,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'
        );
 
 -- 4. Beterraba
@@ -41,7 +40,7 @@ VALUES (
            'QUANTIDADE',
            'Banana',
            5.20,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'
        );
 
 -- 3. Batata doce
@@ -64,7 +63,7 @@ VALUES (
            'QUANTIDADE',
            'Batata doce',
            4.10,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'
        );
 
 
@@ -87,7 +86,7 @@ VALUES (
            'QUANTIDADE',
            'Alface',
            2.50,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -109,7 +108,7 @@ VALUES (
            'QUANTIDADE',
            'Repolho roxo',
            3.90,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -131,7 +130,7 @@ VALUES (
            'QUANTIDADE',
            'Batata doce',
            4.10,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -153,7 +152,7 @@ VALUES (
            'QUANTIDADE',
            'Beterraba',
            2.50,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -175,7 +174,7 @@ VALUES (
            'QUANTIDADE',
            'Banana',
            5.20,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -197,7 +196,7 @@ VALUES (
            'QUANTIDADE',
            'Cebolinha',
            2.40,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -219,7 +218,7 @@ VALUES (
            'QUANTIDADE',
            'Abobrinha',
            3.10,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 INSERT INTO ff_product (
@@ -241,7 +240,7 @@ VALUES (
            'QUANTIDADE',
            'Cenoura',
            3.10,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 -- Produto 9
@@ -264,7 +263,7 @@ VALUES (
            'QUANTIDADE',
            'Maçã',
            4.50,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 -- Produto 10
@@ -287,7 +286,7 @@ VALUES (
            'QUANTIDADE',
            'Chuchu',
            2.70,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
 
 -- Produto 11
@@ -310,5 +309,7 @@ VALUES (
            'QUANTIDADE',
            'Salsinha',
            1.80,
-           '37d7ad4b-9054-42f0-a2a7-fb9d827f24fa'::uuid
+           'f34405ee-f87c-4cf5-b3ae-8f83bc14e524'::uuid
        );
+
+select * from ff_product;

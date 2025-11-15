@@ -52,7 +52,7 @@ public class CreateOrder {
 
         validate(dto);
 
-        var customer = findCustomer("86026f95-3bec-452a-88ba-822e1d888802");
+        var customer = findCustomer(dto.getCustomerId());
 
         var itensWithProducts = addProductsInItems(dto);
 
@@ -86,7 +86,10 @@ public class CreateOrder {
             throw new AktieException(EnumErrorCode.OBJETO_NAO_ENCONTRADO, "Usuário");
         }
 
-        user.decryptSensitiveData();
+        if (!user.getId().getValue().toString().equals("e00d03cd-8c3f-4dcb-82db-60e173f5a49a")) {
+            user.decryptSensitiveData();
+        }
+
 
         return UserMapper.toDTO(user);
     }
