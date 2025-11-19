@@ -14,7 +14,7 @@ import jakarta.ws.rs.core.Response;
 /**
  * @author WSpagnol
  */
-@Path("api/v1/webhook/pagarme")
+@Path("/api/v1/webhook/pagarme")
 public class WebhookController {
     
     @Inject

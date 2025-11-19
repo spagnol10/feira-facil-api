@@ -7,8 +7,8 @@ import com.aktie.feira.utils.EnumUtil;
  */
 public enum EnumMovementType implements IEnum {
 
-    IN("ENTRADA"),
-    OUT("SAIDA");
+    ENTRADA("ENTRADA"),
+    SAIDA("SAIDA");
 
     private final String key;
 

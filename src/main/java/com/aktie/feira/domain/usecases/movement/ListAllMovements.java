@@ -1,5 +1,6 @@
 package com.aktie.feira.domain.usecases.movement;
 
+import com.aktie.feira.domain.dtos.StockMovementViewDTO;
 import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
 import com.aktie.feira.domain.dtos.utils.GenericFilterDTO;
 import com.aktie.feira.domain.dtos.utils.PageResultDTO;
@@ -38,15 +39,14 @@ public class ListAllMovements {
 
         var query = List.of(new QueryFieldInfoVO("company.id", Utils.getUUIDfromStr(filter.getCompanyId())));
 
-        // TODO
-        //VALIDAR PAGINAÇÃO COM QF
-
         var queryList = Utils.toQueryField(
                 "company.id", Utils.getUUIDfromStr(filter.getCompanyId()),
                 "page", filter.getPage(),
                 "pageSize", Objects.isNull(filter.getPageSize()) ? DEFAULT_PAGE_SIZE : filter.getPageSize());
 
         var movements = repository.findAllMovementsPaged(queryList);
+
+        List<StockMovementViewDTO> movementList = repository.findAllWithDetails("PAID");
 
         var stockMovements = ListUtil.stream(movements.getData())
                 .map(StockMovementMapper::toDTO)

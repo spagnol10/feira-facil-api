@@ -2,6 +2,11 @@ package com.aktie.feira.service;
 
 import java.time.LocalDateTime;
 
+import com.aktie.feira.domain.dtos.stock.StockMovementDTO;
+import com.aktie.feira.domain.enums.EnumMovementType;
+import com.aktie.feira.domain.usecases.movement.CreateStockMovement;
+import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeNotificationDataDTO;
+import com.aktie.feira.infra.acquirer.pagarme.dto.PagarmeNotificationDataOrderDTO;
 import org.jboss.logging.Logger;
 
 import com.aktie.feira.domain.dtos.acquirer.CardTransactionDTO;
@@ -27,24 +32,31 @@ public class WebhookService extends AbstractService {
 
     @Transactional
     public Response processOrderNotification(PagarmeNotificationDTO dto) {
-
-        if (!dto.getType().equals("charge.pending")) {
-            return Response.noContent().build();
-        }
-
         try {
             var confirmPayment = new ConfirmPayment(pgOrderRepo, pgStockMovRepo, pagarMeTrxRepo);
 
             CardTransactionDTO cardTransactionDTO = new CardTransactionDTO();
-
             cardTransactionDTO.setAcquirerChargeId(dto.getData().getId());
             cardTransactionDTO.setAmount(NumericUtil.intToBigDecimal(dto.getData().getAmount()));
             cardTransactionDTO.setStatus(EnumCardTransactionStatus.PAID);
             cardTransactionDTO.setTransactionDate(LocalDateTime.now());
 
-            confirmPayment.execute(dto.getData().getOrder().getId(), cardTransactionDTO);
+            var order = confirmPayment.execute(dto.getData().getOrder().getId(), cardTransactionDTO);
+
+            //Gera movimento de SAÍDA de estoque
+            var createStockMovement = new CreateStockMovement(pgStockRepo, pgStockMovRepo, pgProductRepo);
+
+            order.getItems().forEach(item -> {
+                var movement = new StockMovementDTO();
+                movement.setCompanyId(order.getCompany().getId().getValue().toString());
+                movement.setProductId(item.getProduct().getId().getValue().toString());
+                movement.setQuantity(item.getQuantity());
+                movement.setType(EnumMovementType.SAIDA);
+                createStockMovement.execute(movement);
+            });
 
             return Response.noContent().build();
+
         } catch (Exception ex) {
             logger.error("Erro ao processar notificação de pedido", ex);
             return Response.noContent().build();

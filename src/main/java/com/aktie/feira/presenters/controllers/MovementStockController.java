@@ -22,8 +22,7 @@ public class MovementStockController {
 
     @POST
     @Path("/movement")
-    public Response createMovement(@HeaderParam("companyId") String companyId,
-                                   @HeaderParam("productId") String productId,
+    public Response createMovement(@HeaderParam("companyId") String companyId, @HeaderParam("productId") String productId,
                                    StockMovementDTO movementDTO) {
 
         movementDTO.setCompanyId(companyId);
@@ -33,17 +32,6 @@ public class MovementStockController {
 
         return Response.status(204).build();
     }
-
-//    @GET
-//    @Path("/movement/all")
-//    public Response listAllMovements(@HeaderParam("companyId") String companyId,
-//                                     @HeaderParam("companyId")String productId,
-//                                     @QueryParam("page") Integer page) {
-//
-//        var result = service.listAllStockMovements(companyId, productId, page);
-//
-//        return Response.ok(result).build();
-//    }
 
     @GET
     @Path("/movement/all")

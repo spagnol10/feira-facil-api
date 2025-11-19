@@ -1,5 +1,6 @@
 package com.aktie.feira.service;
 
+import com.aktie.feira.domain.dtos.StockMovementViewDTO;
 import com.aktie.feira.domain.dtos.utils.FilterProductDTO;
 import com.aktie.feira.domain.dtos.utils.GenericFilterDTO;
 import com.aktie.feira.domain.dtos.utils.PageResultDTO;
@@ -77,6 +78,7 @@ public class StockService extends AbstractService {
         return createStockMovement.execute(movementDTO);
     }
 
+    @Transactional
     public PageResultDTO<StockMovementResponseDTO> listAllStockMovements(GenericFilterDTO filter) {
 
         if (StringUtils.isEmpty(filter.getCompanyId())) {

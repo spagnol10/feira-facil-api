@@ -37,9 +37,9 @@ public class UpdateProduct {
 
         ProductBO bo = ProductMapper.toBO(existingProduct);
 
-        productRepository.merge(bo);
+        var updated = productRepository.merge(bo);
 
-        return ProductMapper.toDTO(bo);
+        return ProductMapper.toDTO(updated);
     }
 
     private void validate(CompanyDTO company, String productId) {

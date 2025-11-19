@@ -2,6 +2,7 @@ package com.aktie.feira.service;
 
 import com.aktie.feira.domain.dtos.order.OrderDTO;
 import com.aktie.feira.domain.dtos.utils.PageResultDTO;
+import com.aktie.feira.domain.enums.EnumOrderStatus;
 import com.aktie.feira.domain.usecases.order.CloseOrder;
 import com.aktie.feira.domain.usecases.order.CreateOrder;
 import com.aktie.feira.domain.usecases.order.FindOrderBy;
@@ -31,7 +32,7 @@ public class OrderService extends AbstractService {
     }
 
     public PageResultDTO<OrderDTO> listAll(String companyId, String status, String userDocument,
-            String startDate, String endDate, int page) {
+                                           String startDate, String endDate, int page) {
         return new ListAllOrders(pgOrderRepo).execute(companyId, status, userDocument, startDate, endDate, page);
     }
 

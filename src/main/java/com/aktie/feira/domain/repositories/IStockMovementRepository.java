@@ -2,6 +2,7 @@ package com.aktie.feira.domain.repositories;
 
 import java.util.List;
 
+import com.aktie.feira.domain.dtos.StockMovementViewDTO;
 import com.aktie.feira.domain.dtos.utils.PageResultDTO;
 import com.aktie.feira.domain.entities.ProductBO;
 import com.aktie.feira.domain.entities.StockMovementBO;
@@ -21,4 +22,6 @@ public interface IStockMovementRepository {
     List<StockMovementBO> findLastMovBy(List<QueryFieldInfoVO> id);
 
     PageResultDTO<StockMovementBO> findAllMovementsPaged(List<QueryFieldInfoVO> query);
+
+    List<StockMovementViewDTO> findAllWithDetails(String status);
 }
